@@ -31,6 +31,8 @@ context.modules = [
             node.name    = "capture.rnnoise_source"
             node.passive = true
             node.target  = "@TARGET@"
+            audio.channels   = 1
+            audio.position = [ MONO ]
             audio.rate   = 48000
             node.latency = 1024/48000
         }
@@ -38,6 +40,8 @@ context.modules = [
             node.name        = "@SOURCE@"
             node.description = "Mic Denoise (RNNoise)"
             media.class      = Audio/Source
+            audio.channels   = 1
+            audio.position = [ MONO ]
             audio.rate       = 48000
             node.latency     = 1024/48000
             priority.session = 2000
